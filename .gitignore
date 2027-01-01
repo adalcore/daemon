@@ -1,0 +1,5 @@
+*.local
+sandbox-image/
+socket/
+*.node.json
+gohome
